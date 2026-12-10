@@ -11,7 +11,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "com.vinothboys.tamilutilityhub"
+    namespace = "com.aistudio.ainilamsmart.kxrvtp"
     compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
@@ -25,7 +25,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.vinothboys.tamilutilityhub"
+        applicationId = "com.aistudio.ainilamsmart.kxrvtp"
         minSdk = 24
         targetSdk = 36
         versionCode = flutter.versionCode

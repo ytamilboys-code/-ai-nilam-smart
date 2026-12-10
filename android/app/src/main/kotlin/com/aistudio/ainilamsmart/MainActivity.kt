@@ -1,4 +1,4 @@
-package com.vinothboys.tamilutilityhub
+package com.aistudio.ainilamsmart
 
 import io.flutter.embedding.android.FlutterActivity
 
