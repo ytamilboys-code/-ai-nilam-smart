@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../widgets/official_sources_disclaimer.dart';
 
 class UnitConverterScreen extends StatefulWidget {
   const UnitConverterScreen({super.key});
@@ -47,6 +48,9 @@ class _UnitConverterScreenState extends State<UnitConverterScreen> {
               child: Text('${_labels[e.key]}: ${(sqft / e.value).toStringAsFixed(5)}'),
             )).toList(),
           ))),
+        const SizedBox(height: 20),
+        const OfficialSourcesDisclaimer(),
+        const SizedBox(height: 12),
       ]),
     );
   }

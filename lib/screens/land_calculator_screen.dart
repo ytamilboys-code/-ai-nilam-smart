@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../widgets/official_sources_disclaimer.dart';
 
 class LandCalculatorScreen extends StatefulWidget {
   const LandCalculatorScreen({super.key});
@@ -57,6 +58,9 @@ class _LandCalculatorScreenState extends State<LandCalculatorScreen> {
           ],
         ))),
       ],
+      const SizedBox(height: 20),
+      const OfficialSourcesDisclaimer(),
+      const SizedBox(height: 12),
     ]),
   );
 
