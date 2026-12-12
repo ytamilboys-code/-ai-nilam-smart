@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 
 import '../ads/ad_manager.dart';
 import '../ads/banner_ad_widget.dart';
+import '../widgets/official_sources_disclaimer.dart';
+import 'about_screen.dart';
 import 'land_calculator_screen.dart';
 import 'unit_converter_screen.dart';
 
@@ -46,7 +48,19 @@ class _HomeScreenState extends State<HomeScreen> {
       (ta: 'அலகு மாற்றி', en: 'Unit Converter', icon: Icons.swap_horiz, page: const UnitConverterScreen()),
     ];
     return Scaffold(
-      appBar: AppBar(title: const Text('AI Nilam Smart'), centerTitle: true),
+      appBar: AppBar(
+        title: const Text('AI Nilam Smart'),
+        centerTitle: true,
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.info_outline),
+            tooltip: 'About / Settings',
+            onPressed: () {
+              Navigator.push(context, MaterialPageRoute(builder: (_) => const AboutScreen()));
+            },
+          ),
+        ],
+      ),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -90,8 +104,8 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
           const SizedBox(height: 20),
-          const Text('குறிப்பு: கணக்கீடுகள் வழிகாட்டுதலுக்கானவை. சட்டப்பூர்வ நில உரிமைச் சான்றாகாது.',
-              style: TextStyle(fontSize: 12, color: Colors.black54)),
+          const OfficialSourcesDisclaimer(),
+          const SizedBox(height: 12),
         ],
       ),
       bottomNavigationBar: const SafeArea(child: BannerAdWidget()),
