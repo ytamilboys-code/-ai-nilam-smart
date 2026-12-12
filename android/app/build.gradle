@@ -13,7 +13,8 @@ if (keystorePropertiesFile.exists()) {
 android {
     namespace = "com.aistudio.ainilamsmart.kxrvtp"
     compileSdk = 36
-    ndkVersion = flutter.ndkVersion
+    // Keep the native toolchain aligned with current Android plugin dependencies.
+    ndkVersion = "27.0.12077973"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
